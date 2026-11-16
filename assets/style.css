@@ -722,13 +722,12 @@ body:hover .slide-arrow {
 /* ─── Video carousel ─────────────────────────── */
 .video-carousel {
   padding: 60px 40px 80px;
-  position: relative;
 }
 
 .video-carousel__track {
   position: relative;
-  width: 100%;
-  overflow: hidden;
+  max-width: 380px;
+  margin: 0 auto;
 }
 
 .video-carousel__slide {
@@ -742,7 +741,9 @@ body:hover .slide-arrow {
 .video-carousel__slide video {
   width: 100%;
   height: auto;
+  max-height: 68vh;
   display: block;
+  object-fit: contain;
 }
 
 .video-carousel__btn {
@@ -760,8 +761,8 @@ body:hover .slide-arrow {
 }
 
 .video-carousel__btn:hover { opacity: 1; }
-.video-carousel__btn--prev { left: -4px; }
-.video-carousel__btn--next { right: -4px; }
+.video-carousel__btn--prev { left: -44px; }
+.video-carousel__btn--next { right: -44px; }
 
 .video-carousel__btn svg {
   width: 28px;
